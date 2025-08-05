@@ -1,13 +1,29 @@
-body {
+/* index.css - styles globaux */
+
+/* index.css - styles globaux avec fond orange */
+
+html, body, #root {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  height: 100%;
+  font-family: Arial, sans-serif;
+  background-color: #FFA580; /* orange */
+     /* Pour un orange plus clair, tu peux mettre : #FFD580 */
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+button {
+  cursor: pointer;
+  font-size: 1rem;
+  padding: 6px 12px;
+  border: none;
+  background-color: #cc7000; /* orange foncé */
+  color: white;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
 }
+
+button:hover {
+  background-color: #e07b00; /* orange un peu plus clair au hover */
+}
+
+
